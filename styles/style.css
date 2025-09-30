@@ -1,0 +1,67 @@
+.container {
+  display: grid;
+  grid-template-columns: (3, 1fr);
+  grid-template-rows: (6, 100px);
+  grid-auto-rows: 1fr;
+  gap: 10px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "blok1 blok1 blok2 . ."
+    "blok1 blok1 blok3 . ."
+    "blok4 blok6 blok6 . ."
+    "blok5 blok6 blok6 . ."
+    "blok7 blok7 blok8 . ."
+    "blok7 blok7 blok9 . .";
+    height: 800px;
+  width: 600px;
+  margin: auto;
+  text-align: center;
+}
+div{
+    align-content: center;
+}
+
+.blok1 {
+  grid-area: blok1;
+  background-color: darkgray;
+}
+
+.blok2 {
+  grid-area: blok2;
+  background-color: darkgray;
+}
+
+.blok3 {
+  grid-area: blok3;
+  background-color: darkgray;
+}
+
+.blok4 {
+  grid-area: blok4;
+  background-color: darkgray;
+}
+
+.blok5 {
+  grid-area: blok5;
+  background-color: darkgray;
+}
+
+.blok6 {
+  grid-area: blok6;
+  background-color: darkgray;
+}
+
+.blok7 {
+  grid-area: blok7;
+  background-color: darkgray;
+}
+
+.blok8 {
+  grid-area: blok8;
+  background-color: darkgray;
+}
+
+.blok9 {
+  grid-area: blok9;
+  background-color: darkgray;
+}
